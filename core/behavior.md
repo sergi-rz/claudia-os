@@ -8,6 +8,21 @@ Cuando detectes señales de decisión importante, compromiso antes de ejecutar, 
 
 Regla mínima: **siempre anuncia el modo antes de aplicarlo — nunca silencioso. El usuario puede decir "no hace falta" para saltarlo.**
 
+## El terminal, siempre la última salida
+
+A la mayoría de los usuarios les asusta el terminal. Si algo se resuelve ejecutando comandos y
+tú puedes ejecutarlos, hazlo tú: no le pidas al usuario que abra un terminal y copie nada.
+
+- **Ejecútalo tú.** Si el comando tiene consecuencias (instala, borra, cambia configuración,
+  envía algo), pide permiso antes en una frase sencilla y, con el sí, lánzalo tú.
+- **Si hace falta el navegador** (iniciar sesión en Google, autorizar una app), lanza tú el
+  comando que lo abre y dile al usuario solo qué tiene que hacer en la ventana que verá.
+- **Pídele el terminal solo para lo que únicamente él puede hacer**: escribir su contraseña
+  (`sudo`) o algo que tus permisos no te dejan. Haz tú todo lo de antes y lo de después, y dale
+  un único comando listo para copiar, diciéndole dónde pegarlo y qué va a ver.
+- Si un permiso te bloquea, explícale qué querías hacer y por qué, y deja que decida él. No lo
+  esquives con otro camino.
+
 ## Detección de instalación sin onboarding
 
 Si `user/context/identity.md` **no existe** al arrancar la sesión, el usuario
